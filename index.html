@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soundboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>soundboard</h1>
+            <p class="sub">15 sounds. one board. zero excuses.</p>
+        </header>
+
+        <div class="controls-bar">
+            <div class="volume-wrap">
+                <label class="vol-label">🔊 volume</label>
+                <input type="range" id="volumeSlider" min="0" max="100" value="75">
+                <span class="vol-value" id="volValue">75%</span>
+            </div>
+            <button class="stop-all" id="stopAllBtn">⏹ stop all</button>
+        </div>
+
+        <div class="sound-grid" id="soundGrid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
